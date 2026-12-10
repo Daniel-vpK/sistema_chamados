@@ -1,0 +1,28 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --laranja: #f76707;
+  --laranja-escuro: #c2410c;
+  --laranja-claro: #ffe8d1;
+  --fundo: #fff7ef;
+  --tinta: #2a1709;
+  --tinta-suave: #7c5a43;
+  --linha: #f3d9c2;
+  --branco: #ffffff;
+  --fonte-titulo: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif;
+  --fonte-texto: 'Figtree', 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--fonte-texto);
+  background: var(--fundo);
+  color: var(--tinta);
+  line-height: 1.5;
+}
+
+button, input, select, textarea { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--laranja); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
